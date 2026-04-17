@@ -49,11 +49,7 @@ The toolkit operates through five specialized stages to ensure data accuracy and
     pip install -r requirements.txt
     ```
 
-3.  **Configure WebDriver:**
-    Download the [GeckoDriver](https://github.com/mozilla/geckodriver/releases) and move it to your system path.
-    *   **Default Path:** `/usr/local/bin/geckodriver`
-
-4.  **Prepare Input Data:**
+3.  **Prepare Input Data:**
     Create a file named `articles.csv` in the root directory. The file must include a `Website` column containing the target URLs.
 
 ---
